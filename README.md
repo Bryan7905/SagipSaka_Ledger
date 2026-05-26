@@ -21,8 +21,11 @@ Agricultural cooperatives under the Philippine *Sagip Saka Act* benefit from dir
 ## How to Build
 ```bash
 soroban contract build
+```
 
 ## Contract Details
 Contract ID: CCSHP6GEIBAVBXY6VXMTAG4I6YINITC5XQRZHQFQBHXOPKD6ULWDLCMO
 https://stellar.expert/explorer/testnet/contract/CCSHP6GEIBAVBXY6VXMTAG4I6YINITC5XQRZHQFQBHXOPKD6ULWDLCMO
-![alt text](image-1.png)
+
+## Preview
+![SagipSaka Ledger screenshot](image-1.png)
